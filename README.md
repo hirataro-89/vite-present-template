@@ -6,8 +6,8 @@ Vite + Sass + モダンCSSのミニマルな静的サイト制作テンプレー
 
 ## 必要なもの
 
-- **Node.js** `^20.19.0` または `>=22.12.0`（[公式サイト](https://nodejs.org/ja)）
-- **Yarn**（`corepack enable` で有効化）
+- **Node.js** 22.22.2 以降の22系、24.15.0 以降の24系、または26.0.0以上（[公式サイト](https://nodejs.org/ja)）
+- **Yarn** 4.12.0（`corepack enable` で有効化。Corepack が付属しない環境では、先に `npm install -g corepack` を実行）
 
 ## 起動
 
